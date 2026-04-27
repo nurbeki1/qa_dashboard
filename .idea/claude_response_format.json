@@ -1,0 +1,47 @@
+{
+  "lastUpdated": "2026-04-17T09:00:00.000Z",
+  "sprint": "DEV Sprint 78",
+  "summary": {
+    "total": 0,
+    "inTesting": 0,
+    "readyForTesting": 0,
+    "readyForTC": 0,
+    "done": 0,
+    "overdue": 0
+  },
+  "block1_activity": [
+    {
+      "key": "DEV-1",
+      "summary": "Название задачи",
+      "assignee": "Имя Фамилия",
+      "status": "In Testing",
+      "hasTC": false,
+      "updatedYesterday": true
+    }
+  ],
+  "block2_problems": [
+    {
+      "key": "DEV-2",
+      "summary": "Название задачи",
+      "daysInStatus": 5,
+      "openSubtasks": 2,
+      "assignee": "Имя Фамилия"
+    }
+  ],
+  "block3_planning": [
+    {
+      "key": "DEV-3",
+      "summary": "Название задачи",
+      "status": "To Do",
+      "readinessComment": "Готов к анализу — требования описаны"
+    }
+  ],
+  "block4_resources": [
+    {
+      "name": "Имя Фамилия",
+      "activeTasks": 3,
+      "recommendation": ""
+    }
+  ],
+  "block4_recommendation": "Назначить задачу DEV-X на Имя — у него наименьшая загрузка"
+}
